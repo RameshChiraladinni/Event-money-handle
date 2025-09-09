@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Money Event System</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+  <h1 id="title">MONEY EVENT SYSTEM</h1>
+  <input type="text" id="searchInput" placeholder="Search items..." />
+
+  <div style="margin-top:10px;">
+    <input type="text" id="itemName" placeholder="Enter item name" />
+    <input type="number" id="itemAmount" placeholder="Enter amount" min="0" step="0.01" />
+    <button id="addBtn">Add Item</button>
+  </div>
+
+  <div id="totalAmount" aria-live="polite">
+    <span><b id="totalLabel">Total Amount:</b></span> <span>₹0.00</span>
+  </div>
+
+  <table aria-label="Items list">
+    <thead>
+      <tr>
+        <th>S.No</th>
+        <th>Item Name</th>
+        <th>Amount (₹)</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="itemsTableBody">
+      <!-- rows here -->
+    </tbody>
+  </table>
+
+  <div style="margin-top: 20px;">
+    <button class="action-btn show-history" id="showHistoryBtn">Show History</button>
+    <button class="action-btn clear-history" id="clearHistoryBtn">Clear History</button>
+    <button class="action-btn clear-all" id="clearAllBtn">Clear All</button>
+    <button class="action-btn save-data" id="saveDataBtn">Save Data</button>
+    <button class="action-btn restore-data" id="restoreDataBtn">Restore Data</button>
+    <button class="action-btn export-excel" id="exportExcelBtn">Export to Excel</button>
+    <button class="action-btn note-btn" id="noteBtn">Note</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
